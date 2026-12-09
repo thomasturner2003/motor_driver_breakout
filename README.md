@@ -9,4 +9,4 @@ I ordered 30 boards from JLCPCB and were completed to a high quality. As this de
 Very standard, the main challenge is drag soldering the IC with plenty of flux. This is a great task to get more comfortable soldering if you are new to it.
 
 ## Testing review
-Not placing silkscreen labels on the pins was an obvious mistake. It made life quite frustrating having to refer to the board layout. The Dupont pins were slightly angled which was frustrating and required a little force to get into the breadboard, more care should have been taken. However, the board was functional on first attempt which is always nice!
+Not placing silkscreen labels on the pins was an obvious mistake. It made life quite frustrating having to refer to the board layout. The Dupont pins were slightly angled which was frustrating and required a little force to get into the breadboard, more care should have been taken. Finally, a power led would have been useful to see when it powers up. However, the board was functional on first attempt which is always nice!
